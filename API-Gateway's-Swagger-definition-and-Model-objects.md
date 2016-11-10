@@ -229,3 +229,94 @@ Models are used as a payload for the Lambda functions. Here are the four Models 
 }
 }
 ```
+
+####TripReport
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "InitHoverboard",
+  "type": "object",
+  "properties": {
+  "TripStats": {
+       "type": "object",
+       "properties": {
+            "AmpHoursPerMile" : { "type": "integer" },
+            "TripMilesTraveled" : { "type": "integer" },
+            "TripAmpHoursUsed" : { "type": "integer" },
+            "HoverBoardRangeMiles" : { "type": "integer" },
+            "HoverBoardPower" : { "type": "integer" },
+            "MotorPower" : { "type": "integer" },
+            "MotorCurrent" : { "type": "integer" }
+       }
+  },
+  "Telemetry" : {
+      "type": "object",
+       "properties": {
+    "GPSLocation" : { "type": "integer" },
+    "Altimeter" : { "type": "integer" },
+    "GyroSensorX" : { "type": "integer" },
+    "GyroSensorY" : { "type": "integer" },
+    "SonarSensorLeft" : { "type": "integer" },
+    "SonarSensorRight" : { "type": "integer" }
+       }
+  },
+  "Temperature" : {
+      "type": "object",
+       "properties": {
+    "HoverBoardMaximumTemperature" : { "type": "integer" },
+    "MotorTemperature" : { "type": "integer" },
+    "McdTemperature" : { "type": "integer" },
+    "UserBoardTemperature" : { "type": "integer" },
+    "HeadLightTemperature" : { "type": "integer" },
+    "UserBoardTemperatureLeft" : { "type": "integer" },
+    "UserBoardTemperatureRight" : { "type": "integer" },
+    "HeadLightTemperatureLeft" : { "type": "integer" },
+    "HeadLightTemperatureRight" : { "type": "integer" }
+       }
+  },
+  "ForceSensors" : {
+      "type": "object",
+       "properties": {
+    "ForceSensorOne" : { "type": "integer" },
+    "ForceSensorTwo" : { "type": "integer" },
+    "ForceSensorThree" : { "type": "integer" },
+    "ForceSensorFour" : { "type": "integer" },
+    "ForceSensorSum" : { "type": "integer" }
+       }
+  },
+  "Charger" : {
+      "type": "object",
+       "properties": {
+    "PlugVoltageActual" : { "type": "integer" },
+    "PlugCurrentActual" : { "type": "integer" },
+    "BatteryVoltageActual" : { "type": "integer" },
+    "BatteryCurrentActual" : { "type": "integer" }
+       }
+  },
+  
+  "BatteryLeft" : {
+      "type": "object",
+       "properties": {
+    "CellVoltageLeft" : { "type": "integer" },
+    "CellTemperatureLeft" : { "type": "integer" },
+    "BatteryTemperatureLeft" : { "type": "integer" },
+    "BatteryVoltageLeft" : { "type": "integer" },
+    "BatteryCurrentLeft" : { "type": "integer" },
+    "BatteryAmpHoursLeft" : { "type": "integer" }
+       }
+  },
+  "BatteryRight" : {
+      "type": "object",
+       "properties": {
+    "CellVoltageRight" : { "type": "integer" },
+    "CellBalancerRight" : { "type": "integer" },
+    "CellTemperatureRight" : { "type": "integer" },
+    "BatteryTemperatureRight" : { "type": "integer" },
+    "BatteryVoltageRight" : { "type": "integer" },
+    "BatteryCurrentRight" : { "type": "integer" },
+    "BatteryAmpHoursRight" : { "type": "integer" }
+  }
+    }
+  }
+}
+```
