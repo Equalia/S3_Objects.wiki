@@ -321,7 +321,7 @@ Models are used as a payload for the Lambda functions. Here are the four Models 
 }
 ```
 
-##Mapping template syntax
+##Mapping template syntax for HoverBoardConfig
 ```json
 #set($inputRoot = $input.path('$'))
 {
