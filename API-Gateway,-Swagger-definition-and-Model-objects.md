@@ -234,7 +234,7 @@ Models are used as a payload for the Lambda functions. Here are the four Models 
 ```json
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
-  "title": "InitHoverboard",
+  "title": "TripReport",
   "type": "object",
   "properties": {
   "TripStats": {
