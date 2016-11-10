@@ -154,7 +154,7 @@ This API works with the following four Lambda functions `SaveTurnsStats`, `InitH
 ```
 
 ##Model definitions
-Models are used as a payload for the Lambda functions. Here are the four Models i created:
+Models are used as a payload for the Lambda functions. Here are the four Models i have created:
 
 ####InitHoverboard
 
