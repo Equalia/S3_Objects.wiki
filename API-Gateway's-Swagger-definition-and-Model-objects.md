@@ -1,1 +1,1 @@
-This API works with four Lambda functions 'SaveTurnsStats'
+This API works with four Lambda functions `SaveTurnsStats`
