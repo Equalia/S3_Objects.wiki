@@ -320,3 +320,26 @@ Models are used as a payload for the Lambda functions. Here are the four Models 
   }
 }
 ```
+
+##Mapping template syntax
+```json
+#set($inputRoot = $input.path('$'))
+{
+  "HoverBoardConfig": {
+    "HoverBoardNumber": $inputRoot.HoverBoardConfig.HoverBoardNumber,
+    "HoverBoardOwner": $inputRoot.HoverBoardConfig.HoverBoardOwner,
+    "ThetaOffset": $inputRoot.HoverBoardConfig.ThetaOffset,
+    "CurrentLimit": $inputRoot.HoverBoardConfig.CurrentLimit,
+    "CellNumberInSeries": $inputRoot.HoverBoardConfig.CellNumberInSeries,
+    "CellVoltageMinimum": $inputRoot.HoverBoardConfig.CellVoltageMinimum,
+	"CellVoltageNominal": $inputRoot.HoverBoardConfig.CellVoltageNominal,
+	"CellVoltageMaximum": $inputRoot.HoverBoardConfig.CellVoltageMaximum,
+	"BatteryCapacityLeft": $inputRoot.HoverBoardConfig.BatteryCapacityLeft,
+	"BatteryCapacityRight": $inputRoot.HoverBoardConfig.BatteryCapacityRight,
+	"ChargerVoltageSetpoint": $inputRoot.HoverBoardConfig.ChargerVoltageSetpoint,
+	"ChargerCurrentSetpoint": $inputRoot.HoverBoardConfig.ChargerCurrentSetpoint,
+#end
+    ]
+  }
+}
+```
