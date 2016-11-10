@@ -156,4 +156,30 @@ This API works with the following four Lambda functions `SaveTurnsStats`, `InitH
 ####Model definitions
 Models are used as a payload for the Lambda functions. Here are the four Models i created:
 
-######
+######InitHoverboard
+
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "InitHoverboard",
+  "type": "object",
+  "properties": {
+  "HoverBoardConfig": {
+       "type": "object",
+       "properties": {
+            "HoverBoardNumber":{ "type": "integer" },
+            "HoverBoardOwner": { "type": "integer" },
+            "ThetaOffset": { "type": "integer" },
+            "CurrentLimit": { "type": "integer" },
+            "CellNumberInSeries": { "type": "integer" },
+            "CellVoltageMinimum": { "type": "integer" },
+            "CellVoltageNominal": { "type": "integer" },
+            "CellVoltageMaximum": { "type": "integer" },
+            "BatteryCapacityLeft": { "type": "integer" },
+            "BatteryCapacityRight": { "type": "integer" },
+            "ChargerVoltageSetpoint": { "type": "integer" },
+            "ChargerCurrentSetpoint": { "type": "integer" }
+    }
+  }
+}
+}
