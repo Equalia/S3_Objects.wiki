@@ -183,3 +183,49 @@ Models are used as a payload for the Lambda functions. Here are the four Models 
   }
 }
 }
+```
+
+####SaveTurnsStats
+
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "SaveTurnsStats",
+  "type": "object",
+  "properties": {
+  "TurnStats": {
+       "type": "object",
+       "properties": {
+            "HoverBoardSpeed" : { "type": "integer" },
+            "HoverBoardVoltage" : { "type": "integer" },
+            "HoverBoardCurrent" : { "type": "integer" },
+            "GroundAngleMeasured" : { "type": "integer" }
+            }
+}
+            
+    }
+}
+```
+
+####TamperCheck
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "TamperCheck",
+  "type": "object",
+  "properties": {
+  "TamperComponents": {
+       "type": "object",
+       "properties": {
+            "McdBoardPresent" : { "type": "integer" },
+            "BmsBoardPresent" : { "type": "integer" },
+            "UserBoardPresentLeft" : { "type": "integer" },
+            "UserBoardPresentRight" : { "type": "integer" },
+            "BmpsBoardPresentLeft" : { "type": "integer" },
+            "BmpsBoardPresentRight" : { "type": "integer" }
+  
+    }
+  }
+}
+}
+```
